@@ -2,7 +2,7 @@
 
 # 👋 ¡Hola! Bienvenido a mi perfil de GitHub
 
-Soy un desarrollador con experiencia en el desarrollo web y backend, apasionado por crear soluciones eficientes y bien estructuradas.
+Soy un estudiante de DAW con experiencia en el desarrollo web y backend, apasionado por crear soluciones eficientes y bien estructuradas.
 
 ## 🛠️ Tecnologías que uso
 
@@ -13,6 +13,7 @@ Soy un desarrollador con experiencia en el desarrollo web y backend, apasionado 
 - ☕ **Lenguajes de programación**:  
   - Java  
   - JavaScript
+  - -Python
 
 - 🌐 **Frontend**:  
   - HTML5  
