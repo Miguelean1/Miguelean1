@@ -1,26 +1,36 @@
-
-
 # 👋 ¡Hola! Bienvenido a mi perfil de GitHub
 
-Soy un estudiante de DAW con experiencia en el desarrollo web y backend, apasionado por crear soluciones eficientes y bien estructuradas.
+Soy estudiante de Desarrollo de Aplicaciones Web (DAW), con experiencia en desarrollo frontend y backend. Me apasiona construir soluciones eficientes, bien estructuradas y orientadas a buenas prácticas.
 
-## 🛠️ Tecnologías que uso
+## 🛠️ Tecnologías y herramientas
+## 📦 Bases de datos
 
-- 📦 **Bases de datos**:  
-  - MongoDB (NoSQL)  
-  - SQL (relacional)
+- Bases de datos relacionales (en MySQL, con DBBrowser y MySQL Workbench).
 
-- ☕ **Lenguajes de programación**:  
-  - Java  
-  - JavaScript
-  - -Python
+- Bases de datos no relacionales (en MongoDB)
 
-- 🌐 **Frontend**:  
-  - HTML5  
-  - CSS3  
+### ☕ Lenguajes de programación
 
-## 🚀 Sobre mí
+- Java
 
-- Me gusta trabajar en proyectos que combinan frontend y backend.  
-- Disfruto optimizar bases de datos y crear APIs limpias y funcionales.  
-- Siempre estoy aprendiendo nuevas tecnologías para mejorar como desarrollador.
+- JavaScript (en Node.js y Express.js)
+
+- Python (en Django)
+
+### 🌐 Desarrollo frontend
+
+- HTML5 (con Bootstrap y React)
+ 
+- CSS3
+
+### 🚀 Sobre mí
+
+Me interesa el desarrollo full stack, integrando frontend y backend de forma fluida.
+
+Disfruto optimizar bases de datos, mejorar el rendimiento y diseñar APIs limpias y funcionales.
+
+Estoy en constante aprendizaje, explorando nuevas tecnologías y metodologías para mejorar como desarrollador.
+
+### 📫 ¿Hablamos?
+
+Si tienes algún proyecto interesante o simplemente quieres conectar, ¡no dudes en escribirme!
