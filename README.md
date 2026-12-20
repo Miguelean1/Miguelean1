@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Bienvenido a mi perfil de GitHub
 
-Soy estudiante de Desarrollo de Aplicaciones Web (DAW), con experiencia en desarrollo frontend y backend. Me apasiona construir soluciones eficientes, bien estructuradas y orientadas a buenas prácticas.
+Soy un desarrollador de Sevilla, con experiencia en desarrollo frontend y backend. Me apasiona construir soluciones eficientes, bien estructuradas y orientadas a buenas prácticas.
 
 ## 🛠️ Tecnologías y herramientas
 ## 📦 Bases de datos
